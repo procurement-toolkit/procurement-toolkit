@@ -24,9 +24,9 @@ jobs:
       - name: Commit if changed
         run: |
           git config user.name cbm-lab-bot; git config user.email bot@users.noreply.github.com
-          for p in data/fairs fairs en/fairs jikgu cbm-size sitemap.xml rss.xml; do [ -e "$p" ] && git add -A "$p"; done
+          git add -A
           if git diff --staged --quiet; then echo clean; exit 0; fi
-          git commit -m "Auto: fairs $(date -u +%F)"; git pull --rebase origin main && git push origin HEAD:main
+          git commit -m "Auto: fairs $(date -u +%F)"; git pull --rebase --autostash origin main && git push origin HEAD:main
   bids:
     needs: fairs
     if: ${{ always() && github.event.inputs.only_fairs != 'true' }}
@@ -42,13 +42,13 @@ jobs:
       - name: Commit if changed
         run: |
           git config user.name cbm-lab-bot; git config user.email bot@users.noreply.github.com
-          for p in data/bids bids en/bids sitemap.xml sitemap-bids.xml; do [ -e "$p" ] && git add -A "$p"; done
+          git add -A
           if git diff --staged --quiet; then echo clean; exit 0; fi
-          git commit -m "Auto: bids $(date -u +%F)"; git pull --rebase origin main && git push origin HEAD:main
+          git commit -m "Auto: bids $(date -u +%F)"; git pull --rebase --autostash origin main && git push origin HEAD:main
       - name: Wait for deploy, ping IndexNow, health check
         run: |
           sleep 150
           node scripts/bids/ping.mjs; rc=$?
           git add -A data/bids
-          if ! git diff --staged --quiet; then git commit -m "Auto: bids index ping [skip ci]"; git pull --rebase origin main && git push origin HEAD:main; fi
+          if ! git diff --staged --quiet; then git commit -m "Auto: bids index ping [skip ci]"; git pull --rebase --autostash origin main && git push origin HEAD:main; fi
           exit $rc
