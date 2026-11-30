@@ -194,5 +194,12 @@
   "desc": "This GitHub repo is a powerhouse collection of APIs you can start using immediately to build everything from simple automations to full-scale applications. One of the most valuable API lists on GitHub—period. 💪",
   "pushed": "2026-11-19",
   "found": "2026-11-22"
+ },
+ "cheaper-inference/OmniRoute": {
+  "url": "https://github.com/cheaper-inference/OmniRoute",
+  "stars": 91328,
+  "desc": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
+  "pushed": "2026-11-30",
+  "found": "2026-11-30"
  }
 }

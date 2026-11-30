@@ -1582,5 +1582,905 @@
   "coverage": "URL is unknown to Google",
   "lastCrawl": null,
   "checked": "2026-11-23"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-agriculture.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-audit-finance.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-buildings.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-consulting-advisory.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-education-materials.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-engineering-design.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-environment-waste.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-events-travel.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-facility-services.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-food-catering.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-fuel-gas.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-furniture-office.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-general-supplies.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-grants-ngo.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-health-services.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-26T13:29:48Z",
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-humanitarian.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-individual-contractor.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-it-hardware.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-lab-scientific.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-logistics.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-machinery.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-medical-equipment.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-pharma-vaccines.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-power-grid.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-printing-media.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-professional-services.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-renewable-energy.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-research-evaluation.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-roads-bridges.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-security-safety.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-software-development.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-textiles-uniforms.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-26T09:09:32Z",
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-training-capacity.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-vehicles.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-water-sanitation.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-agriculture.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-audit-finance.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-buildings.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-consulting-advisory.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-education-materials.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-engineering-design.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-environment-waste.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-events-travel.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-facility-services.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-food-catering.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-fuel-gas.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-furniture-office.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-general-supplies.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-grants-ngo.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-health-services.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-humanitarian.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-individual-contractor.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-it-hardware.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-lab-scientific.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-logistics.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-machinery.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-medical-equipment.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-pharma-vaccines.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-power-grid.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-printing-media.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-professional-services.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-renewable-energy.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-research-evaluation.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-roads-bridges.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-security-safety.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-software-development.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-textiles-uniforms.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-training-capacity.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-vehicles.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-water-sanitation.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/c-kitchen-equipment.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/c-kitchen-equipment.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/agriculture.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/audit-finance.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Crawled - currently not indexed",
+  "lastCrawl": "2026-11-30T01:14:40Z",
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/buildings.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/consulting-advisory.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/education-materials.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/engineering-design.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/environment-waste.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/events-travel.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/facility-services.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/food-catering.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/fuel-gas.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/furniture-office.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/general-supplies.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/grants-ngo.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/health-services.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/humanitarian.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/index.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/individual-contractor.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/it-hardware.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/kitchen-equipment.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/lab-scientific.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/logistics.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/machinery.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/medical-equipment.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/pharma-vaccines.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/power-grid.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/printing-media.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/professional-services.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/renewable-energy.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/research-evaluation.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/roads-bridges.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/security-safety.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/software-development.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/textiles-uniforms.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/training-capacity.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/vehicles.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/guide/water-sanitation.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Crawled - currently not indexed",
+  "lastCrawl": "2026-11-25T06:34:31Z",
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/agriculture.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-30T11:01:26Z",
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/audit-finance.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-26T02:57:26Z",
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/buildings.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/consulting-advisory.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/education-materials.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/engineering-design.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/environment-waste.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/events-travel.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/facility-services.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/food-catering.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/fuel-gas.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/furniture-office.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-24T20:54:17Z",
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/general-supplies.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/grants-ngo.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-25T02:58:23Z",
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/health-services.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/humanitarian.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/index.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/individual-contractor.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/it-hardware.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/kitchen-equipment.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/lab-scientific.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/logistics.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/machinery.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/medical-equipment.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-26T14:24:23Z",
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/pharma-vaccines.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/power-grid.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/printing-media.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/professional-services.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/renewable-energy.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/research-evaluation.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/roads-bridges.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/security-safety.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/software-development.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/textiles-uniforms.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/training-capacity.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/vehicles.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-28T08:18:09Z",
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/guide/water-sanitation.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-24T19:31:22Z",
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/r-africa.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/r-asia.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/r-europe.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/r-namerica.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-11-30"
  }
 }
