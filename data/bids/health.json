@@ -1,18 +1,18 @@
 {
- "at": "2026-11-27",
- "total": 9624,
+ "at": "2026-12-01",
+ "total": 9677,
  "bySource": {
+  "ungm": 852,
   "boamp-fr": 1500,
-  "ungm": 815,
-  "uk": 12,
-  "undp": 527,
-  "sam-gov": 1500,
+  "undp": 476,
+  "find-tender-uk": 81,
   "korea-g2b": 1500,
-  "find-tender-uk": 73,
-  "world-bank": 214,
-  "canada-buys": 871,
+  "sam-gov": 1500,
+  "uk": 18,
+  "world-bank": 240,
+  "canada-buys": 832,
   "eu-ted": 1500,
-  "secop-co": 1112
+  "secop-co": 1178
  },
  "failedSources": []
 }
