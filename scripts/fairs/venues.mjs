@@ -82,13 +82,13 @@ const LIST_HINT = /전시|박람회|exhibit|schedule|calendar|일정|event|expo|
 // cfg: { id, city, cc, lists: [urls], detail: RegExp|null }
 export async function crawlVenue(cfg, cache, today, { maxLists = 40, maxPages = 160, delay = 350, log = () => {} } = {}) {
   const origin = new URL(cfg.lists[0]).origin, out = [], seenList = new Set(), cand = new Map();
-  let lists = cfg.lists.slice(), fetched = 0;
+  let lists = cfg.lists.slice(), fetched = 0, lastLinks = [];
   const same = u => { try { return new URL(u).origin === origin; } catch { return false; } };
   for (let i = 0; i < lists.length && i < maxLists; i++) {
     if (seenList.has(lists[i])) continue; seenList.add(lists[i]);
     let html; try { html = await get(lists[i]); } catch (e) { log(`list fail ${e.message}`); continue; } await sleep(delay);
     const ls = links(html, lists[i]).filter(x => same(x.u) && !/\.(jpg|png|pdf|zip|css|js)(\?|$)/i.test(x.u));
-    log(`list ${lists[i]} links=${ls.length}`);
+    log(`list ${lists[i]} links=${ls.length}`); if (ls.length) lastLinks = ls;
     for (const r of [...listRows(html), ...listRowsText(html)]) if (looksTrade(r.n) && r.e >= today && (Date.parse(r.e) - Date.parse(r.s)) / 864e5 <= 14) out.push({ ...r, u: lists[i] + '#' + encodeURIComponent(r.n).slice(0, 40) });
     for (const x of ls) {
       const isDetail = cfg.detail ? cfg.detail.test(x.u) : (looksTrade(x.t) && x.t.length >= 6);
@@ -98,6 +98,7 @@ export async function crawlVenue(cfg, cache, today, { maxLists = 40, maxPages = 
     }
   }
   log(`candidates=${cand.size}`);
+  if (!cand.size && lastLinks.length) log('sample links (no candidates): ' + lastLinks.slice(0, 12).map(x => x.u + ' | ' + String(x.t).slice(0, 30)).join(' || '));
   for (const [u, t] of cand) {
     const c = cache[u];
     if (c && (c.skip || (c.e && c.e >= today)) && c.at === today.slice(0, 7)) { if (c.n && c.s) out.push({ ...c, u }); continue; }   // refetch at most monthly
