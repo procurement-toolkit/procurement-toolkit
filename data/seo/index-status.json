@@ -2482,5 +2482,905 @@
   "coverage": "URL is unknown to Google",
   "lastCrawl": null,
   "checked": "2026-11-30"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/r-oceania.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/r-samerica.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/r-africa.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/r-asia.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/r-europe.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/r-namerica.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/r-oceania.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/r-samerica.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/sam-gov.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/sam-gov.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/bids/korea-g2b.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/bids/korea-g2b.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/c-agri.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/c-building.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/c-chemicals.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-30T22:27:07Z",
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/c-consumer.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/c-electronics.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/c-energy.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/c-food.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/c-logistics.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/c-machinery.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/c-medical.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/c-mobility.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/c-other.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/index.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/c-agri.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/c-building.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-26T03:27:37Z",
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/c-chemicals.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/c-consumer.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/c-electronics.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/c-energy.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/c-food.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/c-logistics.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/c-machinery.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/c-medical.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/c-mobility.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/c-other.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/index.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/country/de.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/country/us.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/country/de.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/country/us.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/ahk-iraq.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/countries.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/enterprise-sg.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/ice-italy.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/in-embassy.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/iraq-mot.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/jetro.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/kif.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/lombardia.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/m-2026-12.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/m-2027-01.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/m-2027-02.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/m-2027-03.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/m-2027-04.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/m-2027-05.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-06T10:23:11Z",
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/m-2027-06.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/m-2027-07.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/m-2027-08.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/m-2027-09.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-29T10:36:13Z",
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/m-2027-10.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/m-2027-11.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/m-2027-12.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/official.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/promosalons.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/r-asia.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/r-europe.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/r-mideast.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/r-namerica.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/trade-gov.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/ahk-iraq.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/countries.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/enterprise-sg.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/ice-italy.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/in-embassy.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/iraq-mot.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/jetro.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/kif.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/lombardia.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/m-2026-12.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/m-2027-01.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/m-2027-02.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/m-2027-03.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/m-2027-04.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/m-2027-05.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-04T21:08:14Z",
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/m-2027-06.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/m-2027-07.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-30T22:27:20Z",
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/m-2027-08.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/m-2027-09.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/m-2027-10.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/m-2027-11.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/m-2027-12.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/official.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-04T18:09:55Z",
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/promosalons.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/r-asia.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/r-europe.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/r-mideast.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/r-namerica.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/trade-gov.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/country/ae.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/country/cn.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/country/es.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/country/fr.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-27T09:53:13Z",
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/country/in.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/country/iq.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/country/it.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/country/jp.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/country/kr.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/country/kw.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/country/tr.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/country/ae.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/country/cn.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/country/es.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-24T21:59:47Z",
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/country/fr.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-27T07:45:56Z",
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/country/in.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/country/iq.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/country/it.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/country/jp.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/country/kr.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/country/kw.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/country/tr.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/barcelona.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/berlin.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/cologne.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/dortmund.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/dubai.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/dusseldorf.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/essen.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/frankfurt-am-main.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/frankfurt.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/friedrichshafen.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/fukuoka.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/goyang.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/hamburg.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/hanover.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/izmir.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/kuwait-city.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/leipzig.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/lyon.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/madrid.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/milano.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/mumbai.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-06T07:46:24Z",
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/munich.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/new-delhi.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/nuremberg.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "URL is unknown to Google",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/paris.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-11-27T12:43:07Z",
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/rho.html": {
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-06T21:35:09Z",
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/shanghai.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
+ },
+ "https://procurement-toolkit-eight.vercel.app/fairs/city/stuttgart.html": {
+  "verdict": "NEUTRAL",
+  "coverage": "Discovered - currently not indexed",
+  "lastCrawl": null,
+  "checked": "2026-12-07"
  }
 }
