@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07",
+ "fetched": "2026-12-14",
  "rows": [
   {
    "keys": [
@@ -10,6 +10,56 @@
    "impressions": 1,
    "ctr": 0,
    "position": 63
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/canada-buys.html",
+    "canada bids"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/country/afghanistan.html",
+    "\"unicef\" +\"honduras\""
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 104
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/country/afghanistan.html",
+    "ungm afghanistan"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/country/argentina.html",
+    "bonas upcoming tender"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/country/argentina.html",
+    "euna open bids"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
   },
   {
    "keys": [
@@ -47,9 +97,9 @@
     "undp montenegro procurement"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 7.5
+   "position": 7.333333333333333
   },
   {
    "keys": [
@@ -113,6 +163,46 @@
   },
   {
    "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/guide/general-supplies.html",
+    "procurement notices"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/guide/general-supplies.html",
+    "public sector supplies"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 34
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/guide/general-supplies.html",
+    "supplies tenders"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/guide/general-supplies.html",
+    "supply of equipment"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "keys": [
     "https://procurement-toolkit-eight.vercel.app/en/bids/guide/medical-equipment.html",
     "healthcare equipment tenders"
    ],
@@ -173,6 +263,56 @@
   },
   {
    "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/guide/research-evaluation.html",
+    "research tender"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/guide/textiles-uniforms.html",
+    "clothing tenders"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 65.375
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/guide/textiles-uniforms.html",
+    "school uniform supplier tender"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/guide/textiles-uniforms.html",
+    "school uniform supplier tender process"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 66.5
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/guide/textiles-uniforms.html",
+    "uniform contracts"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 73
+  },
+  {
+   "keys": [
     "https://procurement-toolkit-eight.vercel.app/en/bids/guide/vehicles.html",
     "government tenders for vehicles"
    ],
@@ -180,6 +320,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 51
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/n/04de6ecb2e",
+    "it procurement seychelles"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
   },
   {
    "keys": [
@@ -227,14 +377,64 @@
     "it procurement seychelles"
    ],
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 21,
    "ctr": 0,
-   "position": 18.8
+   "position": 17.238095238095237
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/ungm.html",
+    "un global marketplace ungm procurement knowledge centre url"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/ungm.html",
+    "ungm"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/ungm.html",
+    "ungm appel d'offre"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/ungm.html",
+    "ungm tenders"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 68
   },
   {
    "keys": [
     "https://procurement-toolkit-eight.vercel.app/en/fairs/city/paris.html",
     "foire de paris 2027 dates"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/city/rho.html",
+    "fiera milano 20017 rho mi"
    ],
    "clicks": 0,
    "impressions": 1,
@@ -283,6 +483,66 @@
   },
   {
    "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/ambiente-2027.html",
+    "ambient 2027"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 79
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/ambiente-2027.html",
+    "ambiente 2026 dates"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 65.5
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/ambiente-2027.html",
+    "ambiente 2027"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 80
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/ambiente-2027.html",
+    "ambiente 2027 termin"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 73
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/ambiente-2027.html",
+    "ambiente fair"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 85
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/ambiente-2027.html",
+    "ambiente show"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45
+  },
+  {
+   "keys": [
     "https://procurement-toolkit-eight.vercel.app/en/fairs/f/electronica-2026.html",
     "elecronica 2026"
    ],
@@ -303,6 +563,56 @@
   },
   {
    "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/electronica-2026.html",
+    "electronica conference 2026"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/electronica-2026.html",
+    "electronica fair 2026"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/electronica-2026.html",
+    "electronica munich 2026"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/electronica-2026.html",
+    "electronica trade show 2026"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/electronica-2026.html",
+    "expo elettronica 2026"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "keys": [
     "https://procurement-toolkit-eight.vercel.app/en/fairs/f/fair-8a04fd-2026.html",
     "design korea 2026"
    ],
@@ -310,6 +620,26 @@
    "impressions": 1,
    "ctr": 0,
    "position": 51
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/hvacr-world-2026.html",
+    "hvacr world dubai 2026"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 35
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/ism-cologne-2027.html",
+    "ism colonia 2027"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
   },
   {
    "keys": [
@@ -327,9 +657,9 @@
     "해외 전시회 일정"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 43
+   "position": 30
   },
   {
    "keys": [
@@ -350,6 +680,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 32
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/jikgu/baedaeji.html",
+    "배대지 배송비"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
   },
   {
    "keys": [
@@ -393,6 +733,26 @@
   },
   {
    "keys": [
+    "https://procurement-toolkit-eight.vercel.app/jikgu/tax-160usd.html",
+    "160 달러"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/jikgu/tax-160usd.html",
+    "160달러"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
     "https://procurement-toolkit-eight.vercel.app/personal-duty-calculator.html",
     "150달러 관세 얼마"
    ],
@@ -400,6 +760,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 73
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/personal-duty-calculator.html",
+    "관세 계산"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
   },
   {
    "keys": [
@@ -420,6 +790,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 63
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/personal-duty-calculator.html",
+    "시계 관세 계산기"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 67
   }
  ]
 }
