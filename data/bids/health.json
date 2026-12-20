@@ -1,18 +1,21 @@
 {
- "at": "2026-12-01",
- "total": 9723,
+ "at": "2026-12-20",
+ "total": 7478,
  "bySource": {
-  "ungm": 881,
-  "undp": 490,
-  "uk": 19,
-  "sam-gov": 1500,
-  "boamp-fr": 1500,
-  "korea-g2b": 1500,
-  "find-tender-uk": 83,
-  "world-bank": 240,
-  "canada-buys": 832,
-  "eu-ted": 1500,
+  "sam-gov": 1117,
+  "ungm": 481,
+  "canada-buys": 899,
+  "uk": 16,
+  "korea-g2b": 970,
+  "find-tender-uk": 100,
+  "world-bank": 150,
+  "eu-ted": 1428,
+  "undp": 29,
+  "boamp-fr": 1110,
   "secop-co": 1178
  },
- "failedSources": []
+ "failedSources": [
+  "boamp-fr: not JSON: {\"total_count\": 5971, \"results\": [{\"idweb\": \"26-121954\", \"id\": \"26_121954\", \"contractfolderid\": \"360cf867-7f53-4368-88db-1f02c5bcf1cd\", \"objet\": \"Maintenance multi-technique et travaux sur l",
+  "secop-co: HTTP 503 <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n        \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1"
+ ]
 }
