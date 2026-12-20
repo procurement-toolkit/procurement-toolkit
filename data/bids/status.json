@@ -1,23 +1,23 @@
 {
  "world-bank": {
   "ok": true,
-  "n": 37,
-  "at": "2026-12-01"
+  "n": 53,
+  "at": "2026-12-20"
  },
  "uk": {
   "ok": true,
-  "n": 7,
-  "at": "2026-12-01"
+  "n": 11,
+  "at": "2026-12-20"
  },
  "eu-ted": {
   "ok": true,
-  "n": 897,
-  "at": "2026-12-01"
+  "n": 933,
+  "at": "2026-12-20"
  },
  "ungm": {
   "ok": true,
   "n": 435,
-  "at": "2026-12-01"
+  "at": "2026-12-20"
  },
  "au-tenders": {
   "ok": true,
@@ -26,42 +26,44 @@
  },
  "canada-buys": {
   "ok": true,
-  "n": 924,
-  "at": "2026-12-01"
+  "n": 956,
+  "at": "2026-12-20"
  },
  "prozorro": {
   "ok": true,
   "n": 0,
-  "at": "2026-12-01"
+  "at": "2026-12-20"
  },
  "korea-g2b": {
   "ok": true,
-  "n": 907,
-  "at": "2026-12-01"
+  "n": 904,
+  "at": "2026-12-20"
  },
  "undp": {
   "ok": true,
-  "n": 488,
-  "at": "2026-12-01"
+  "n": 0,
+  "at": "2026-12-20"
  },
  "boamp-fr": {
-  "ok": true,
+  "ok": false,
   "n": 600,
-  "at": "2026-12-01"
+  "at": "2026-12-20",
+  "error": "not JSON: {\"total_count\": 5971, \"results\": [{\"idweb\": \"26-121954\", \"id\": \"26_121954\", \"contractfolderid\": \"360cf867-7f53-4368-88db-1f02c5bcf1cd\", \"objet\": \"Maintenance multi-technique et travaux sur l"
  },
  "find-tender-uk": {
   "ok": true,
-  "n": 30,
-  "at": "2026-12-01"
+  "n": 56,
+  "at": "2026-12-20"
  },
  "secop-co": {
-  "ok": true,
+  "ok": false,
   "n": 881,
-  "at": "2026-12-01"
+  "at": "2026-12-20",
+  "error": "HTTP 503 <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n        \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1"
  },
  "sam-gov": {
   "ok": true,
   "n": 1000,
-  "at": "2026-12-01"
+  "at": "2026-12-20"
  }
 }
