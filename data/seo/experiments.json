@@ -116,5 +116,20 @@
   "keywordGaps": 140,
   "indexed": 99,
   "tracked": 714
+ },
+ {
+  "date": "2026-12-21",
+  "avgScore": 92,
+  "pages": 1506,
+  "lowest": [
+   "cbm-size/index.html:79",
+   "jikgu/index.html:81",
+   "recalls/hazard-shock.html:81",
+   "en/consulting.html:83",
+   "en/fairs/city/bangkok.html:83"
+  ],
+  "keywordGaps": 139,
+  "indexed": 123,
+  "tracked": 815
  }
 ]

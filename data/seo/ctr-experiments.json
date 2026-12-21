@@ -1,1 +1,14 @@
-{}
+{
+ "https://procurement-toolkit-eight.vercel.app/en/fairs/f/horeca-kuwait-2027.html": {
+  "start": "2026-12-21",
+  "base": {
+   "impr": 130,
+   "clicks": 0,
+   "ctr": 0,
+   "pos": 1
+  },
+  "topQueries": [
+   "events"
+  ]
+ }
+}

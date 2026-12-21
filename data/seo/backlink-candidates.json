@@ -236,5 +236,26 @@
   "desc": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
   "pushed": "2026-12-14",
   "found": "2026-12-14"
+ },
+ "rohitg00/awesome-claude-code-toolkit": {
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
+  "stars": 2924,
+  "desc": "A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 community skills, 42 commands, 20 hooks, 15 rules, 7 templates, 17 MCP configs, 122 companion apps, and 166 ecosystem tools.",
+  "pushed": "2026-12-20",
+  "found": "2026-12-21"
+ },
+ "okhosting/awesome-open-data": {
+  "url": "https://github.com/okhosting/awesome-open-data",
+  "stars": 29,
+  "desc": "List of free and open datasets for machine learning, arranged by topic",
+  "pushed": "2026-12-19",
+  "found": "2026-12-21"
+ },
+ "zhuima/awesome-cloudflare": {
+  "url": "https://github.com/zhuima/awesome-cloudflare",
+  "stars": 15708,
+  "desc": "⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, blogs and other resources.",
+  "pushed": "2026-12-20",
+  "found": "2026-12-21"
  }
 }
