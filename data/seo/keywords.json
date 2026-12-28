@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "seeds": {
   "cbm 계산": {
    "suggestions": [
@@ -15,7 +15,7 @@
     "lcl cbm 계산"
    ],
    "newSinceLast": [],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "cbm calculator": {
    "suggestions": [
@@ -30,10 +30,8 @@
     "cbm calculator for sea shipment",
     "cbm calculator in meter"
    ],
-   "newSinceLast": [
-    "cbm calculator in meter"
-   ],
-   "checked": "2026-12-21"
+   "newSinceLast": [],
+   "checked": "2026-12-28"
   },
   "수입원가 계산": {
    "suggestions": [
@@ -42,7 +40,7 @@
     "수입원가 계산 프로그램"
    ],
    "newSinceLast": [],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "fob cif": {
    "suggestions": [
@@ -51,16 +49,16 @@
     "fob cif ddp",
     "fob cif or ddp",
     "fob cif cfr",
-    "fob cif exw",
     "fob cif full form",
-    "fob cif difference",
     "fob cif exw meaning",
+    "fob cif difference",
+    "fob cif meaning in shipping",
     "fob cif adalah"
    ],
    "newSinceLast": [
-    "fob cif adalah"
+    "fob cif meaning in shipping"
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "landed cost": {
    "suggestions": [
@@ -71,19 +69,19 @@
     "landed cost netsuite",
     "landed cost vs fob",
     "landed cost vs cogs",
-    "landed cost management in oracle fusion",
     "landed cost example",
+    "landed cost management in oracle fusion",
     "landed cost factor"
    ],
    "newSinceLast": [],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "인코텀즈": {
    "suggestions": [
     "인코텀즈 조건",
     "인코텀즈 dap",
-    "인코텀즈 2020",
     "인코텀즈 뜻",
+    "인코텀즈 2020",
     "인코텀즈 fca",
     "인코텀즈 cif",
     "인코텀즈 ddp",
@@ -92,25 +90,23 @@
     "인코텀즈 cip"
    ],
    "newSinceLast": [],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "incoterms 2020": {
    "suggestions": [
+    "incoterms 2020 dap",
     "incoterms 2020 chart",
     "incoterms 2020 fca",
-    "incoterms 2020 dap",
     "incoterms 2020 pdf",
     "incoterms 2020 ddp",
-    "incoterms 2020 exw",
     "incoterms 2020 meaning",
+    "incoterms 2020 exw",
     "incoterms 2020 fca definition",
-    "incoterms 2020 cip",
-    "incoterms 2020 dap definition"
+    "incoterms 2020 dap definition",
+    "incoterms 2020 cip"
    ],
-   "newSinceLast": [
-    "incoterms 2020 dap definition"
-   ],
-   "checked": "2026-12-21"
+   "newSinceLast": [],
+   "checked": "2026-12-28"
   },
   "환헤지": {
    "suggestions": [
@@ -120,16 +116,13 @@
     "환헤지 etf 디시",
     "환헤지 etf 장단점",
     "환헤지 비용",
-    "환헤지 전략",
     "환헤지 디시",
+    "환헤지 전략",
     "환헤지 장단점",
     "환헤지 s&p500"
    ],
-   "newSinceLast": [
-    "환헤지 장단점",
-    "환헤지 s&p500"
-   ],
-   "checked": "2026-12-21"
+   "newSinceLast": [],
+   "checked": "2026-12-28"
   },
   "선물환": {
    "suggestions": [
@@ -137,53 +130,54 @@
     "선물환 매도",
     "선물환 계약",
     "선물환 거래",
-    "선물환 프리미엄",
     "선물환 회계처리",
     "선물환 포지션 한도",
     "선물환 통화선물",
     "선물환 매도 뜻",
-    "선물환 헤지"
+    "선물환 헤지",
+    "선물환 포지션"
    ],
    "newSinceLast": [
-    "선물환 헤지"
+    "선물환 포지션"
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "fx hedging": {
    "suggestions": [
-    "fx hedging strategies",
     "fx hedging explained",
+    "fx hedging strategies",
     "fx hedging jobs",
     "fx hedging example",
     "fx hedging meaning",
-    "fx hedging adalah",
-    "fx hedging instruments",
     "fx hedging products",
+    "fx hedging instruments",
     "fx hedging treasury",
-    "fx hedging cost formula"
+    "fx hedging cost formula",
+    "fx hedging"
    ],
    "newSinceLast": [
-    "fx hedging cost formula"
+    "fx hedging"
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "안전재고": {
    "suggestions": [
     "안전재고 공식",
     "안전재고 뜻",
     "안전재고 계산 공식",
-    "안전재고 관리",
     "안전재고 설정 기준",
-    "안전재고 비율",
     "안전재고 영어로",
     "안전재고 계산",
     "안전재고 엑셀",
-    "안전재고 기준"
+    "안전재고 기준",
+    "안전재고 관리기준",
+    "안전재고 서비스계수"
    ],
    "newSinceLast": [
-    "안전재고 기준"
+    "안전재고 관리기준",
+    "안전재고 서비스계수"
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "safety stock": {
    "suggestions": [
@@ -192,34 +186,33 @@
     "safety stock meaning",
     "safety stock calculation formula",
     "safety stock images",
-    "safety stock exists for which of the following reasons",
-    "safety stock formula with z score",
     "safety stock vs reorder point",
+    "safety stock formula with z score",
     "safety stock inventory",
+    "safety stock exists for which of the following reasons",
     "safety stock in sap"
    ],
-   "newSinceLast": [
-    "safety stock formula"
-   ],
-   "checked": "2026-12-21"
+   "newSinceLast": [],
+   "checked": "2026-12-28"
   },
   "economic order quantity": {
    "suggestions": [
-    "economic order quantity formula",
     "economic order quantity (eoq)",
     "economic order quantity model",
     "economic order quantity meaning",
+    "economic order quantity (eoq) model",
     "economic order quantity (eoq) formula",
     "economic order quantity calculator",
-    "economic order quantity (eoq) model",
+    "economic order quantity equation",
     "economic order quantity adalah",
-    "economic order quantity in cost accounting",
-    "economic order quantity examples"
+    "economic order quantity examples",
+    "economic order quantity graph"
    ],
    "newSinceLast": [
-    "economic order quantity examples"
+    "economic order quantity equation",
+    "economic order quantity graph"
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "oee": {
    "suggestions": [
@@ -229,13 +222,15 @@
     "oee manufacturing meaning",
     "oee formula",
     "oee definition",
-    "oee calculation formula",
     "oee stands for",
+    "oee calculation formula",
     "oee metrics",
-    "oee equation"
+    "oee vs oem"
    ],
-   "newSinceLast": [],
-   "checked": "2026-12-21"
+   "newSinceLast": [
+    "oee vs oem"
+   ],
+   "checked": "2026-12-28"
   },
   "abc 분석": {
    "suggestions": [
@@ -251,23 +246,23 @@
     "메뉴 abc 분석"
    ],
    "newSinceLast": [],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "abc analysis": {
    "suggestions": [
-    "abc analysis meaning",
     "abc analysis of inventory",
+    "abc analysis meaning",
+    "abc analysis example",
     "abc analysis behavior",
     "abc analysis is based upon the principle that",
-    "abc analysis example",
-    "abc analysis in inventory management",
     "abc analysis aba",
+    "abc analysis in inventory management",
     "abc analysis supply chain",
     "abc analysis psychology",
     "abc analysis formula"
    ],
    "newSinceLast": [],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "hs code": {
    "suggestions": [
@@ -276,48 +271,50 @@
     "hs code meaning",
     "hs code list",
     "hs code for books",
-    "hs code search",
-    "hs code for stickers",
     "hs code vs hts code",
-    "hs code for clothing",
-    "hs code lookup usa"
+    "hs code search",
+    "hs code lookup usa",
+    "hs code for stickers",
+    "hs code for clothing"
    ],
    "newSinceLast": [],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "컨테이너 적재": {
    "suggestions": [
     "컨테이너 적재 시뮬레이션",
     "컨테이너 적재 계산기",
-    "컨테이너 적재 프로그램",
     "컨테이너 적재 계산 엑셀",
     "컨테이너 적재",
     "컨테이너 적재 중량",
     "컨테이너 적재 방법",
     "컨테이너 적재 높이",
     "컨테이너 적재 계산",
-    "컨테이너 적재 수량 계산"
+    "컨테이너 적재 수량 계산",
+    "컨테이너 적재 위치"
    ],
    "newSinceLast": [
-    "컨테이너 적재 계산"
+    "컨테이너 적재 위치"
    ],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "디머리지": {
    "suggestions": [
     "디머리지 디텐션",
     "디머리지 디텐션 차이",
     "디머리지 뜻",
-    "디머리지 디텐션 스토리지",
     "디머리지 비용",
     "디머리지 차지",
+    "디머리지 디텐션 스토리지",
     "디머리지 영어로",
     "디머리지 디스패치",
-    "디머리지 스토리지",
-    "디머리지 디텐션 뜻"
+    "디머리지 프리타임",
+    "디머리지 스토리지"
    ],
-   "newSinceLast": [],
-   "checked": "2026-12-21"
+   "newSinceLast": [
+    "디머리지 프리타임"
+   ],
+   "checked": "2026-12-28"
   },
   "demurrage and detention": {
    "suggestions": [
@@ -325,34 +322,31 @@
     "demurrage and detention meaning",
     "demurrage and detention difference",
     "demurrage and detention adalah",
-    "demurrage and detention charges meaning",
     "demurrage and detention charges difference",
+    "demurrage and detention charges meaning",
     "demurrage and detention cma",
-    "demurrage and detention in chinese",
+    "demurrage and detention cma cgm",
     "demurrage and detention maersk",
-    "demurrage and detention cma cgm"
+    "demurrage and detention in chinese"
    ],
-   "newSinceLast": [
-    "demurrage and detention in chinese",
-    "demurrage and detention cma cgm"
-   ],
-   "checked": "2026-12-21"
+   "newSinceLast": [],
+   "checked": "2026-12-28"
   },
   "total cost of ownership": {
    "suggestions": [
     "total cost of ownership calculator",
     "total cost of ownership meaning",
     "total cost of ownership car",
-    "total cost of ownership car calculator",
     "total cost of ownership (tco)",
+    "total cost of ownership car calculator",
     "total cost of ownership analysis",
-    "total cost of ownership calculator house",
     "total cost of ownership in supply chain",
     "total cost of ownership model",
-    "total cost of ownership in procurement"
+    "total cost of ownership in procurement",
+    "total cost of ownership calculator house"
    ],
    "newSinceLast": [],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "supplier scorecard": {
    "suggestions": [
@@ -367,10 +361,8 @@
     "supplier scorecard software",
     "supplier scorecard quality"
    ],
-   "newSinceLast": [
-    "supplier scorecard quality"
-   ],
-   "checked": "2026-12-21"
+   "newSinceLast": [],
+   "checked": "2026-12-28"
   },
   "kraljic matrix": {
    "suggestions": [
@@ -386,23 +378,25 @@
     "kraljic matrix for supplier segmentation"
    ],
    "newSinceLast": [],
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "payment terms": {
    "suggestions": [
     "payment terms net 30",
+    "payment terms table in sap",
+    "payment terms net 30 meaning",
     "payment terms meaning",
     "payment terms on invoice",
-    "payment terms net 30 meaning",
     "payment terms cod",
     "payment terms examples",
     "payment terms cia",
     "payment terms cod meaning",
-    "payment terms calculator",
-    "payment terms t/t"
+    "payment terms calculator"
    ],
-   "newSinceLast": [],
-   "checked": "2026-12-21"
+   "newSinceLast": [
+    "payment terms table in sap"
+   ],
+   "checked": "2026-12-28"
   }
  }
 }

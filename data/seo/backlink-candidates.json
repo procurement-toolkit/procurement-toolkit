@@ -257,5 +257,12 @@
   "desc": "⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, blogs and other resources.",
   "pushed": "2026-12-20",
   "found": "2026-12-21"
+ },
+ "sickn33/agentic-awesome-skills": {
+  "url": "https://github.com/sickn33/agentic-awesome-skills",
+  "stars": 55614,
+  "desc": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "pushed": "2026-12-28",
+  "found": "2026-12-28"
  }
 }

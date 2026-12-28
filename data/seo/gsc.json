@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21",
+ "fetched": "2026-12-28",
  "rows": [
   {
    "keys": [
@@ -20,16 +20,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 10
-  },
-  {
-   "keys": [
-    "https://procurement-toolkit-eight.vercel.app/combined-taxation-guide.html",
-    "합산과세 기준"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 63
   },
   {
    "keys": [
@@ -197,9 +187,9 @@
     "office supplies procurement for public sector"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 34.333333333333336
+   "position": 37
   },
   {
    "keys": [
@@ -207,9 +197,9 @@
     "office supplies tender documentation support"
    ],
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 3,
    "ctr": 0,
-   "position": 25
+   "position": 27.333333333333332
   },
   {
    "keys": [
@@ -287,19 +277,9 @@
     "healthcare equipment tenders"
    ],
    "clicks": 0,
-   "impressions": 11,
+   "impressions": 8,
    "ctr": 0,
-   "position": 26
-  },
-  {
-   "keys": [
-    "https://procurement-toolkit-eight.vercel.app/en/bids/guide/medical-equipment.html",
-    "medical device tender response"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
+   "position": 22.5
   },
   {
    "keys": [
@@ -330,16 +310,6 @@
    "impressions": 3,
    "ctr": 0,
    "position": 23.666666666666668
-  },
-  {
-   "keys": [
-    "https://procurement-toolkit-eight.vercel.app/en/bids/guide/medical-equipment.html",
-    "tender in medical"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 78
   },
   {
    "keys": [
@@ -454,6 +424,16 @@
   {
    "keys": [
     "https://procurement-toolkit-eight.vercel.app/en/bids/n/98e02fb0e7",
+    "\"rfq\" \"deadline\" ngo -site:ungm.org -site:reliefweb.int -site:acbar.org -site:drc.ngo -site:worldbank.org -site:devex.com -site:developmentaid.org -site:tendersontime.com -site:globaltenders.com -site:dgmarket.com"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/bids/n/98e02fb0e7",
     "undp botswana tenders"
    ],
    "clicks": 0,
@@ -523,6 +503,36 @@
   },
   {
    "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/email-generator.html",
+    "procure e-mail online"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/email-generator.html",
+    "procure email online"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/email-generator.html",
+    "procure mailer online"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
     "https://procurement-toolkit-eight.vercel.app/en/fairs/city/hanover.html",
     "hannover fairs"
    ],
@@ -577,9 +587,9 @@
     "trade fair"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 79.5
+   "position": 80
   },
   {
    "keys": [
@@ -600,6 +610,26 @@
    "impressions": 1,
    "ctr": 0,
    "position": 60
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/2027-aiot-2027-10.html",
+    "ai 전시회"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/2027-aiot-2027-10.html",
+    "science fair"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 1
   },
   {
    "keys": [
@@ -753,6 +783,16 @@
   },
   {
    "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/expo-surface-2027.html",
+    "surface technology 2027"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 35
+  },
+  {
+   "keys": [
     "https://procurement-toolkit-eight.vercel.app/en/fairs/f/fair-8a04fd-2026.html",
     "design korea 2026"
    ],
@@ -773,13 +813,43 @@
   },
   {
    "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/fruit-logistica-2027.html",
+    "fruit logistica 2027"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 71
+  },
+  {
+   "keys": [
     "https://procurement-toolkit-eight.vercel.app/en/fairs/f/horeca-kuwait-2027.html",
     "events"
    ],
    "clicks": 0,
-   "impressions": 130,
+   "impressions": 134,
    "ctr": 0,
    "position": 1
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/horeca-kuwait-2027.html",
+    "events in kuwait"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/f/horeca-kuwait-2027.html",
+    "kuwait events"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
   },
   {
    "keys": [
@@ -823,6 +893,16 @@
   },
   {
    "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/index.html",
+    "international trade fairs calendar 2026-27"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 66
+  },
+  {
+   "keys": [
     "https://procurement-toolkit-eight.vercel.app/en/fairs/venue/coex.html",
     "coex 2027"
    ],
@@ -840,6 +920,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 6
+  },
+  {
+   "keys": [
+    "https://procurement-toolkit-eight.vercel.app/en/fairs/venue/setec.html",
+    "setec"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 25
   },
   {
    "keys": [
