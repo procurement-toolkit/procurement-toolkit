@@ -1,0 +1,607 @@
+{
+  "date": "2027-01-02",
+  "recalls": [
+    {
+      "RecallID": 11124,
+      "RecallNumber": "27162",
+      "RecallDate": "2026-12-31T00:00:00",
+      "Description": "This recall involves Amazon Essentials Unisex Kids’ Garden Clogs, model number AEUC32089F25. The clogs are made of plastic molded EVA with ventilation holes on the sides and plastic rivets attached to the strap. They were sold in infant sizes 0 to 6 months and toddler sizes 6.5 to 11 in nine colors: black, blue, lavender, navy, pink, red, red/white/navy multi, tan and white. The shoe size and the manufacturing lot code C25112524BNX are printed on the strap.",
+      "URL": "https://www.cpsc.gov/Recalls/2027/Amazon-Recalls-Amazon-Essentials-Unisex-Kids-Garden-Clogs-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+      "Title": "Amazon Recalls Amazon Essentials Unisex Kids’ Garden Clogs Due to Risk of Serious Injury or Death from Choking Hazard",
+      "ConsumerContact": "Amazon toll-free at 888-280-4331 anytime or online at https://www.amazon.com/your-product-safety-alerts or www.amazon.com and click on “Product Recalls” at the bottom of the page for more information.",
+      "LastPublishDate": "2026-12-31T00:00:00",
+      "Products": [
+        {
+          "Name": "Amazon Essentials Unisex Kids’ Garden Clogs",
+          "Description": "",
+          "Model": "",
+          "Type": "Shoes, Sandals & Boots",
+          "CategoryID": "2122",
+          "NumberOfUnits": "About 5,633"
+        }
+      ],
+      "Inconjunctions": [],
+      "Images": [
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledAmazonEssentialsUnisexKidsGardenClogsmodelnumberAEUC32089F25.png?VersionId=KdMWDADtKRFKNmg.w5bm0s.6o.w7l3Nx&itok=BrIttYYt",
+          "Caption": "Recalled Amazon Essentials Unisex Kids’ Garden Clogs model number AEUC32089F25"
+        },
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledAmazonEssentialsUnisexKidsGardenClogsSideView.png?VersionId=3bz21gBUt.C0LOuuKwXUOkqqko_QSqIa&itok=gfBe9cjf",
+          "Caption": "Recalled Amazon Essentials Unisex Kids’ Garden Clogs Side View"
+        },
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/ManufacturingLotCodeC25112524BNXprintedonthestrapoftheclog.png?VersionId=8rdxxPrnvG6bkiXdXicDHtvg1B5k8gA.&itok=wHtmMHaA",
+          "Caption": "Manufacturing Lot Code C25112524BNX printed on the strap of the clog"
+        }
+      ],
+      "Injuries": [
+        {
+          "Name": "The firm has received two reports of the clogs breaking or the back portion detaching. No injuries have been reported."
+        }
+      ],
+      "Manufacturers": [],
+      "Retailers": [
+        {
+          "Name": "Sold Online At:\nAmazon.com from April 2026 through October 2026 for between $12 and $25.",
+          "CompanyID": ""
+        }
+      ],
+      "Importers": [
+        {
+          "Name": "Amazon.com Services LLC, of Seattle, Washington",
+          "CompanyID": ""
+        }
+      ],
+      "Distributors": [],
+      "SoldAtLabel": null,
+      "ManufacturerCountries": [
+        {
+          "Country": "Vietnam"
+        }
+      ],
+      "ProductUPCs": [],
+      "Hazards": [
+        {
+          "Name": "The clogs’ strap rivets can detach, posing a risk of serious injury or death from a choking hazard.",
+          "HazardType": "",
+          "HazardTypeID": ""
+        }
+      ],
+      "Remedies": [
+        {
+          "Name": "Consumers should stop using the clogs immediately and dispose of the heel strap and rivets that hold the strap onto the clogs. Consumers should visit “Recalls and Product Safety Alerts” at https://www.amazon.com/your-product-safety-alerts to confirm disposal of the strap and rivets to obtain a refund. Upon confirmation of disposal, consumers will be issued a full refund to a valid payment method in their Amazon wallet or an Amazon gift card. Consumers can continue to use the clogs once the strap and rivets have been removed."
+        }
+      ],
+      "RemedyOptions": [
+        {
+          "Option": "Refund"
+        }
+      ]
+    },
+    {
+      "RecallID": 11123,
+      "RecallNumber": "27163",
+      "RecallDate": "2026-12-31T00:00:00",
+      "Description": "This recall involves Panta-branded adult portable bed rails. The single-bar metal bed rails have rounded dark gray foam rubber handle grips and a black fabric storage pouch. The bed rails measure about 39.57 inches tall by 12.4 inches wide and weigh about 6 pounds. “Panta” is printed on the rail’s storage pouch. This recall involves bedrails with a single bar only.",
+      "URL": "https://www.cpsc.gov/Recalls/2027/Autex-Direct-Recalls-Panta-Adult-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+      "Title": "Autex Direct Recalls Panta Adult Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+      "ConsumerContact": "Autex Direct by email at autexrecall@proton.me",
+      "LastPublishDate": "2026-12-31T00:00:00",
+      "Products": [
+        {
+          "Name": "Panta Adult Portable Bed Rails",
+          "Description": "",
+          "Model": "",
+          "Type": "Adult Bed Rails",
+          "CategoryID": "1791",
+          "NumberOfUnits": "About 3,500"
+        }
+      ],
+      "Inconjunctions": [],
+      "Images": [
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledPantaAdultPortableBedRail.png?VersionId=uaYr1p4q_T.e9BPDok2jq7dOb28Ocnp.&itok=gfrxL7Jf",
+          "Caption": "Recalled Panta Adult Portable Bed Rail"
+        },
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/Pantaisprintedonthestoragepouchoftherecalledadultportablebedrails.png?VersionId=bP7OcdT9_nNAAuIOoJEff2OnaDWVj8Hj&itok=Hu27cRFW",
+          "Caption": "“Panta” is printed on the storage pouch of the recalled adult portable bed rails."
+        }
+      ],
+      "Injuries": [
+        {
+          "Name": "None reported"
+        }
+      ],
+      "Manufacturers": [],
+      "Retailers": [
+        {
+          "Name": "Sold Online At:\nAmazon.com from July 2025 through June 2026 for between $39 and $43.",
+          "CompanyID": ""
+        },
+        {
+          "Name": "Nanling Jingsheng E-Commerce Co., Ltd., dba Autex Direct, of China",
+          "CompanyID": ""
+        }
+      ],
+      "Importers": [],
+      "Distributors": [],
+      "SoldAtLabel": null,
+      "ManufacturerCountries": [],
+      "ProductUPCs": [],
+      "Hazards": [
+        {
+          "Name": "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. Also, the adult bed rails do not meet structural stability or retention strap requirements, posing entrapment hazards. In addition, the bed rails do not bear the required hazard warning labels.",
+          "HazardType": "",
+          "HazardTypeID": ""
+        }
+      ],
+      "Remedies": [
+        {
+          "Name": "Consumers should stop using the bed rails immediately and contact Autex Direct for a full refund. Consumers will be asked to cut the rail’s black storage pouch, straps and foam padding, write in permanent marker “RECALLED” on the upper and lower bed rails, and send a photo of the marked rails to autexrecall@proton.me. Consumers should then dispose of the recalled product."
+        }
+      ],
+      "RemedyOptions": [
+        {
+          "Option": "Refund"
+        }
+      ]
+    },
+    {
+      "RecallID": 11120,
+      "RecallNumber": "27165",
+      "RecallDate": "2026-12-31T00:00:00",
+      "Description": "This recall involves the CHAOZI0-branded Undertale Flower Plush Toys. The flower-shaped toys have yellow petals, a white face with a black mouth and black eyes, and a green stem. The toys have a clear plastic suction cup at the top.",
+      "URL": "https://www.cpsc.gov/Recalls/2027/Dongguan-Shi-Baodun-Recalls-CHAOZI0-Undertale-Flower-Plush-Toys-Due-to-Risk-of-Serious-Injury-from-Phthalate-Exposure-Violate-Federal-Phthalates-Ban",
+      "Title": "Dongguan Shi Baodun Recalls CHAOZI0 Undertale Flower Plush Toys Due to Risk of Serious Injury from Phthalate Exposure; Violate Federal Phthalates Ban",
+      "ConsumerContact": "Dongguan Shi Baodun Trading by email at xingpai0085@163.com",
+      "LastPublishDate": "2026-12-31T00:00:00",
+      "Products": [
+        {
+          "Name": "CHAOZI0 Undertale Flower Plush Toys",
+          "Description": "",
+          "Model": "",
+          "Type": "Dolls, Plush Toys, and Action Figures",
+          "CategoryID": "841",
+          "NumberOfUnits": "About 522"
+        }
+      ],
+      "Inconjunctions": [],
+      "Images": [
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledCHAOZI0UndertaleFlowerPlushToy.png?VersionId=h8AYY__48BsaXZ.cZ_Mqj0IqqAmEBQjl&itok=4t06D0jI",
+          "Caption": "Recalled CHAOZI0 Undertale Flower Plush Toy"
+        }
+      ],
+      "Injuries": [
+        {
+          "Name": "None reported"
+        }
+      ],
+      "Manufacturers": [
+        {
+          "Name": "Yiwu KuRong E-Commerce Trading Co. Ltd., of China",
+          "CompanyID": ""
+        }
+      ],
+      "Retailers": [
+        {
+          "Name": "Amazon.com from July 2026 through September 2026 for about $17.",
+          "CompanyID": ""
+        }
+      ],
+      "Importers": [
+        {
+          "Name": "Dongguan Shi Baodun Trading Co., Ltd., of China",
+          "CompanyID": ""
+        }
+      ],
+      "Distributors": [],
+      "SoldAtLabel": null,
+      "ManufacturerCountries": [
+        {
+          "Country": "China"
+        }
+      ],
+      "ProductUPCs": [],
+      "Hazards": [
+        {
+          "Name": "The suction cup in the recalled toys contains a regulated phthalate which violates the federal phthalates ban. Phthalates are toxic if ingested by young children and can cause adverse health effects.",
+          "HazardType": "",
+          "HazardTypeID": ""
+        }
+      ],
+      "Remedies": [
+        {
+          "Name": "Consumers should stop using the toy immediately, take it away from children, and contact Dongguan Shi Baodun for a full refund. Consumers will be asked to destroy the plush toy and plastic suction cup by cutting them in half and send a photo of the destroyed product to xingpai0085@163.com. Consumers should then dispose of the destroyed product."
+        }
+      ],
+      "RemedyOptions": [
+        {
+          "Option": "Refund"
+        }
+      ]
+    },
+    {
+      "RecallID": 11122,
+      "RecallNumber": "27164",
+      "RecallDate": "2026-12-31T00:00:00",
+      "Description": "This recall involves Jimonda-branded pajama sets. The long-sleeve top and matching pants pajamas were sold in pink, blue, green, brown and in sizes 7/8 through 12/13 years. “Jimonda” and the size are printed on the pajamas’ neck label.",
+      "URL": "https://www.cpsc.gov/Recalls/2027/Jimonda-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standards-for-Childrens-Sleepwear",
+      "Title": "Jimonda Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s Sleepwear",
+      "ConsumerContact": "Jimonda by email at Jimonda-Pajamas-recall@outlook.com\n\nE-mail",
+      "LastPublishDate": "2026-12-31T00:00:00",
+      "Products": [
+        {
+          "Name": "Jimonda Children’s Pajama Sets",
+          "Description": "",
+          "Model": "",
+          "Type": "Nightwear",
+          "CategoryID": "123",
+          "NumberOfUnits": "About 2,195"
+        }
+      ],
+      "Inconjunctions": [],
+      "Images": [
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledJimondaChildrensPajamaSet.png?VersionId=NJssu4Am4B8x8CO9Y6mdSb4FVnJZ1XUo&itok=naARv_pz",
+          "Caption": "Recalled Jimonda Children’s Pajama Set"
+        }
+      ],
+      "Injuries": [
+        {
+          "Name": "None reported"
+        }
+      ],
+      "Manufacturers": [],
+      "Retailers": [
+        {
+          "Name": "Sold Online At:\nAmazon.com from May 2026 through November 2026 for about $15.",
+          "CompanyID": ""
+        },
+        {
+          "Name": "Quan Zhou King Go Apparels Co., Ltd. dba Jimonda, of China",
+          "CompanyID": ""
+        }
+      ],
+      "Importers": [],
+      "Distributors": [],
+      "SoldAtLabel": null,
+      "ManufacturerCountries": [
+        {
+          "Country": "China"
+        }
+      ],
+      "ProductUPCs": [],
+      "Hazards": [
+        {
+          "Name": "The recalled pajama sets violate the mandatory safety standards for children’s sleepwear, posing a risk of serious injury or death to children from burns.",
+          "HazardType": "",
+          "HazardTypeID": ""
+        }
+      ],
+      "Remedies": [
+        {
+          "Name": "Consumers should stop using the pajamas immediately and contact Jimonda for a full refund. Consumers will be asked to destroy the pajamas by cutting them in half and send a photo of the destroyed pajama set to Jimonda-Pajamas-recall@outlook.com. Consumers should then dispose of the destroyed product."
+        }
+      ],
+      "RemedyOptions": [
+        {
+          "Option": "Refund"
+        }
+      ]
+    },
+    {
+      "RecallID": 11125,
+      "RecallNumber": "27161",
+      "RecallDate": "2026-12-31T00:00:00",
+      "Description": "This recall involves the Majabike 7-in-1 Montessori Baby Teething Toy Set. The set comes with a pull string teether toy, six soft blocks, six stacking cups, six stacking rings, six matching eggs, three suction spinners and a sensory exploration box with six blocks. The violative pull string teething toy has a yellow star-shaped disc with a yellow ball in the middle and six long, silicone pull strings of various colors running through the ball. “Model NO. PX40” is printed on the bottom of the product packaging.",
+      "URL": "https://www.cpsc.gov/Recalls/2027/Majabike-Recalls-Montessori-Baby-Teething-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard-Violate-Mandatory-Standard-for-Toys",
+      "Title": "Majabike Recalls Montessori Baby Teething Toy Sets Due to Risk of Serious Injury or Death from Choking Hazard; Violate Mandatory Standard for Toys",
+      "ConsumerContact": "Majabike email at sanxuanyuan123@163.com.",
+      "LastPublishDate": "2026-12-31T00:00:00",
+      "Products": [
+        {
+          "Name": "Majabike 7-in-1 Montessori Baby Teething Toy Sets, Model PX40",
+          "Description": "",
+          "Model": "",
+          "Type": "Baby",
+          "CategoryID": "2240",
+          "NumberOfUnits": "About 9,992"
+        }
+      ],
+      "Inconjunctions": [],
+      "Images": [
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledMajabike7_in_1MontessoriBabyTeethingToySetPullStringTeethingToyinmiddle.png?VersionId=DEXODIhNOsKH2n165sOXqnOuW7XT.opq&itok=rxYCWJge",
+          "Caption": "Recalled Majabike 7-in-1 Montessori Baby Teething Toy Set (Pull String Teething Toy in middle)"
+        },
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledMajabikePullStringTeethingToy.png?VersionId=1l8eNgkE5fKeluUSr_Rv4vHhxb59yU.d&itok=KXosPKg2",
+          "Caption": "Recalled Majabike Pull String Teething Toy"
+        },
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledMajabike7_in_1MontessoriBabyTeethingToySetmodelnumberPX40.png?VersionId=peFw7Vmm6y8Y93EWkhrJEywy.5OjNoS0&itok=DC4wL88U",
+          "Caption": "Recalled Majabike 7-in-1 Montessori Baby Teething Toy Set (Bottom of outer packaging with model number “PX40”)"
+        }
+      ],
+      "Injuries": [
+        {
+          "Name": "None reported"
+        }
+      ],
+      "Manufacturers": [
+        {
+          "Name": "Jieyang Sanxuanyuan Trading Co. Ltd. (Jieyangshisanxuanyuanshangmaoyouxiangongsi), dba Majabike, of China.",
+          "CompanyID": ""
+        }
+      ],
+      "Retailers": [
+        {
+          "Name": "Sold At:\nAmazon.com from November 2024 through November 2026 for about $30.",
+          "CompanyID": ""
+        }
+      ],
+      "Importers": [],
+      "Distributors": [],
+      "SoldAtLabel": null,
+      "ManufacturerCountries": [
+        {
+          "Country": "China"
+        }
+      ],
+      "ProductUPCs": [],
+      "Hazards": [
+        {
+          "Name": "The recalled baby toy sets contain a pull string teething toy that violates the mandatory standard for toys because the silicone strings are narrower and longer than permitted. The silicone strings can reach the back of children’s throats and become lodged, posing a risk of respiratory distress and deadly choking hazard.",
+          "HazardType": "",
+          "HazardTypeID": ""
+        }
+      ],
+      "Remedies": [
+        {
+          "Name": "Consumers should stop using the pull string teether toys immediately, take them away from children and contact Majabike for a full refund. Consumers will be asked to destroy the pull string teething toy by cutting all silicone strings and writing in permanent marker “RECALLED” on the main body of the toy and send a photo of the destroyed toy to sanxuanyuan123@163.com. Consumers should then dispose of the destroyed product."
+        }
+      ],
+      "RemedyOptions": [
+        {
+          "Option": "Refund"
+        }
+      ]
+    },
+    {
+      "RecallID": 11126,
+      "RecallNumber": "27159",
+      "RecallDate": "2026-12-31T00:00:00",
+      "Description": "This recall involves Pearhead Christmas-themed teething toys. The teething toys are sold as a reindeer with model number 51318, and Santa with model number 51314. The model numbers are printed on the care tag sewn into the right side of the plush body and on the packaging card in the barcode section on the back. The reindeer teether has a tan and white body and a Santa hat, is holding a plush present, and has a white silicone bubble ring on one side. The Santa teether has a red velvet suit and a hat, holds a blue present, and has a white silicone bubble ring on one side.",
+      "URL": "https://www.cpsc.gov/Recalls/2027/Pearhead-Recalls-Christmas-Themed-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Hazard",
+      "Title": "Pearhead Recalls Christmas-Themed Teething Toys Due to Risk of Serious Injury or Death from Choking Hazard",
+      "ConsumerContact": "Pearhead toll-free at 888-308-4928 from 9:30 a.m. to 6 p.m. ET Monday through Friday, email at service@pearhead.com  or online at https://www.pearhead.com/pages/santa-and-reindeer-teether-recall or www.pearhead.com and click on “Recall Information” at bottom of page for more details.",
+      "LastPublishDate": "2026-12-31T00:00:00",
+      "Products": [
+        {
+          "Name": "Pearhead Reindeer and Santa Plush Teether Toys",
+          "Description": "",
+          "Model": "",
+          "Type": "Baby",
+          "CategoryID": "2240",
+          "NumberOfUnits": "About 61,150"
+        }
+      ],
+      "Inconjunctions": [],
+      "Images": [
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledReindeerTeether.png?VersionId=9foc.AtUWs0FmSKUoUgA3CFMAzDjY582&itok=F4PIR6p8",
+          "Caption": "Recalled Reindeer Teether"
+        },
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledSantaTeether.png?VersionId=ODKiDJM_i8r6X4ELEcdad0pcc1bRJBb2&itok=DoAS2RSo",
+          "Caption": "Recalled Santa Teether"
+        }
+      ],
+      "Injuries": [
+        {
+          "Name": "The firm has received one report of the pom-pom detaching from the hat of the teether. No injuries have been reported."
+        }
+      ],
+      "Manufacturers": [],
+      "Retailers": [
+        {
+          "Name": "Sold At:\nInstore at Target from September 2026 through December 2026 and online at Amazon.com from October 2026 through December 2026 for about $7.",
+          "CompanyID": ""
+        }
+      ],
+      "Importers": [
+        {
+          "Name": "Pearhead, Inc., of Brooklyn, New York",
+          "CompanyID": ""
+        }
+      ],
+      "Distributors": [],
+      "SoldAtLabel": null,
+      "ManufacturerCountries": [
+        {
+          "Country": "China"
+        }
+      ],
+      "ProductUPCs": [],
+      "Hazards": [
+        {
+          "Name": "The white pom-pom attached to the hat of the teethers can detach, posing a risk of serious injury or death from a choking hazard to infants and young children.",
+          "HazardType": "",
+          "HazardTypeID": ""
+        }
+      ],
+      "Remedies": [
+        {
+          "Name": "Consumers should stop using the teething toys immediately, take them away from children and contact Pearhead to receive a full refund in the form of a check by mail. Consumers will be asked to destroy the toy by cutting the plush body of the teether in half and sending a photo of the destroyed toy to service@pearhead.com. Consumers should then dispose of the destroyed product."
+        }
+      ],
+      "RemedyOptions": [
+        {
+          "Option": "Refund"
+        }
+      ]
+    },
+    {
+      "RecallID": 11121,
+      "RecallNumber": "27167",
+      "RecallDate": "2026-12-31T00:00:00",
+      "Description": "This recall involves Siebenschläfer-branded adult portable bed rails, model HC033, for use on adult beds. The recalled bed rails are made of alloy steel with rounded gray foam rubber handle grips. The bed rails measure 20.8 inches tall by 29 inches wide. The bed rails have the model number “HC033” printed on a label located on the side of the bed rail handle.",
+      "URL": "https://www.cpsc.gov/Recalls/2027/Sailer-Tech-Recalls-Siebenschlafer-Adult-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+      "Title": "Sailer Tech Recalls Siebenschläfer Adult Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+      "ConsumerContact": "Sailer Tech email at Siebenschlaferrecall@outlook.com.",
+      "LastPublishDate": "2026-12-31T00:00:00",
+      "Products": [
+        {
+          "Name": "Siebenschläfer Adult Portable Bed Rails, model HC033",
+          "Description": "",
+          "Model": "",
+          "Type": "Bed Rails",
+          "CategoryID": "232",
+          "NumberOfUnits": "About 3,000"
+        }
+      ],
+      "Inconjunctions": [],
+      "Images": [
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledSiebenschl%C3%A4ferAdultPortableBedRailsfront.png?VersionId=KqLO7OJWJp7LxWEHG5AvP9W58qU5v99x&itok=oNtElIqM",
+          "Caption": "Recalled Siebenschläfer Adult Portable Bed Rails (front)"
+        },
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledSiebenschl%C3%A4ferAdultPortableBedRailsside.png?VersionId=G5pbi.eTvuD9TCfkrYU84ayHpk7x_BXk&itok=nvnsW1cH",
+          "Caption": "Recalled Siebenschläfer Adult Portable Bed Rails (side)"
+        },
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledSiebenschl%C3%A4ferAdultPortableBedRailsback.png?VersionId=Oxljipg9_IqG.1R7Prr5W4og6FfMdntj&itok=qC9wZ8Zp",
+          "Caption": "Recalled Siebenschläfer Adult Portable Bed Rails (back)"
+        },
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledSiebenschl%C3%A4ferAdultPortableBedRailsModelNumberHC033.png?VersionId=pMXLNZcpykii5Oqg4MQsQ09xgFPbAtKR&itok=d5OVQMaO",
+          "Caption": "Recalled Siebenschläfer Adult Portable Bed Rails label showing the model number HC033"
+        }
+      ],
+      "Injuries": [
+        {
+          "Name": "None reported"
+        }
+      ],
+      "Manufacturers": [
+        {
+          "Name": "Zhongshan Yungu Daily Products Co., Ltd., of China",
+          "CompanyID": ""
+        }
+      ],
+      "Retailers": [
+        {
+          "Name": "Sold Online At:\nAmazon.com from April 2026 through October 2026 for $70.",
+          "CompanyID": ""
+        },
+        {
+          "Name": "Foshan Sailer Technology Co., Ltd., dba Sailer Tech, of China",
+          "CompanyID": ""
+        }
+      ],
+      "Importers": [],
+      "Distributors": [],
+      "SoldAtLabel": null,
+      "ManufacturerCountries": [
+        {
+          "Country": "China"
+        }
+      ],
+      "ProductUPCs": [],
+      "Hazards": [
+        {
+          "Name": "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation.  In addition, the bed rails do not bear the required hazard warning labels.",
+          "HazardType": "",
+          "HazardTypeID": ""
+        }
+      ],
+      "Remedies": [
+        {
+          "Name": "Consumers should stop using the recalled adult portable bed rails immediately and contact Sailer Tech to obtain a free replacement bed rail. Consumers will be asked to disassemble the recalled bed rail, cut the safety straps in half, and write “RECALLED” on the upper and lower metal rails with a permanent marker. Email photos showing the disassembled product, cut straps, and marked rails to Siebenschlaferrecall@outlook.com. Once verified, Sailer Tech will send a free replacement from its U.S. warehouse, and the recalled bed rail may be disposed of."
+        }
+      ],
+      "RemedyOptions": [
+        {
+          "Option": "Replace"
+        }
+      ]
+    },
+    {
+      "RecallID": 11119,
+      "RecallNumber": "27166",
+      "RecallDate": "2026-12-31T00:00:00",
+      "Description": "This recall involves the Vevor Kids Wiggle Car, model HD-6003S.  The ride-on children’s toy is red and consists of tools, screws, PU wheels, a fabric seat, a footrest with red PVC plastic, an extension, a handlebar with red PVC plastic, a brake handle covered with black foam and a lengthened extension. The extension bar has the model number “HD-6003S” and a black and white sticker on it. The black and red seat is made of PVC and reads “WAVE ROLLER”. The retail box reads “VEVOR TOUGH TOOLS, HALF PRICE”.",
+      "URL": "https://www.cpsc.gov/Recalls/2027/Sanven-Technology-Recalls-Vevor-Childrens-Ride-on-Toys-Due-to-Risk-of-Serious-Injury-from-Lead-Poisoning-Violate-Federal-Lead-Paint-Ban",
+      "Title": "Sanven Technology Recalls Vevor Children’s Ride-on Toys Due to Risk of Serious Injury from Lead Poisoning; Violate Federal Lead Paint Ban",
+      "ConsumerContact": "Sanven Technology toll-free at 855-599-6320 from 9 a.m. to 5 p.m. PT Monday through Friday, email at recalling@vevor.com or online at https://www.vevor.com and click “Product Recall” at the top of the page for more information.",
+      "LastPublishDate": "2026-12-31T00:00:00",
+      "Products": [
+        {
+          "Name": "Vevor Kid’s Wiggle Car Ride-on Toys",
+          "Description": "",
+          "Model": "",
+          "Type": "Toy Cars",
+          "CategoryID": "2188",
+          "NumberOfUnits": "About 2,900"
+        }
+      ],
+      "Inconjunctions": [],
+      "Images": [
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledVevorKidsWiggleCarfrontview.png?VersionId=YHCI8oY9s0NTaNWMosaOo0D8Me671yjc&itok=So3TpclB",
+          "Caption": "Recalled Vevor Kids Wiggle Car (front view)"
+        },
+        {
+          "URL": "https://www.cpsc.gov/s3fs-public/styles/recall_product/public/RecalledVevorKidsWiggleCarsideview.png?VersionId=JEPsbk3Q4DSnpwGH9Q3dYouWFRaNh5V_&itok=EOvblNXi",
+          "Caption": "Recalled Vevor Kids Wiggle Car (side view)"
+        }
+      ],
+      "Injuries": [
+        {
+          "Name": "None Reported"
+        }
+      ],
+      "Manufacturers": [],
+      "Retailers": [
+        {
+          "Name": "Sold Online At:\nVevor.com and Amazon.com from December 2024 through June 2026 for about $43.",
+          "CompanyID": ""
+        },
+        {
+          "Name": "Sanven Technology Ltd., dba Vevor, of Rancho Cucamonga, California",
+          "CompanyID": ""
+        }
+      ],
+      "Importers": [],
+      "Distributors": [],
+      "SoldAtLabel": null,
+      "ManufacturerCountries": [
+        {
+          "Country": "China"
+        }
+      ],
+      "ProductUPCs": [],
+      "Hazards": [
+        {
+          "Name": "The recalled toys contain levels of lead that exceed the standard set in the federal lead paint ban. Lead is toxic if ingested by young children and can cause adverse health issues.",
+          "HazardType": "",
+          "HazardTypeID": ""
+        }
+      ],
+      "Remedies": [
+        {
+          "Name": "Consumers should stop using the toys immediately and contact Vevor for a full refund. Consumers will be asked to destroy the toy by cutting the seat cushion in half and send a photo of the destroyed toy to recalling@vevor.com. Consumers will also be asked to dispose of the recalled product according to local and state regulations."
+        }
+      ],
+      "RemedyOptions": [
+        {
+          "Option": "Refund"
+        }
+      ]
+    }
+  ]
+}
